@@ -202,3 +202,37 @@ Incluiría algunos requisitos no funcionales mínimos (por ejemplo, volumen espe
 Esto permitiría tomar decisiones arquitectónicas más fundamentadas sobre aspectos como persistencia, escalabilidad, manejo de estados y optimización de consultas.
 
 Durante la implementación asumí que se trataba de un MVP para un único usuario operativo, por lo que varias decisiones se orientaron a la simplicidad y mantenibilidad por encima de la escalabilidad.
+
+# Capturas
+
+### Imagen 1
+
+![img1](docs/images/img1.png)
+
+### Imagen 2
+
+![img2](docs/images/img2.png)
+
+### Imagen 3
+
+![img3](docs/images/img3.png)
+
+### Imagen 4
+
+![img4](docs/images/img4.png)
+
+### Imagen 5
+
+![img5](docs/images/img5.png)
+
+### Imagen 6
+
+![img6](docs/images/img6.png)
+
+### Imagen 7
+
+![img7](docs/images/img7.png)
+
+### Imagen 8
+
+![img8](docs/images/img8.png)
