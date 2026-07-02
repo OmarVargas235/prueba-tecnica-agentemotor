@@ -203,6 +203,8 @@ Esto permitiría tomar decisiones arquitectónicas más fundamentadas sobre aspe
 
 Durante la implementación asumí que se trataba de un MVP para un único usuario operativo, por lo que varias decisiones se orientaron a la simplicidad y mantenibilidad por encima de la escalabilidad.
 
+---
+
 # Capturas
 
 ### Imagen 1
